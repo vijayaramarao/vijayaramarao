@@ -6,7 +6,7 @@ Roomtrail is an open-source Electron/Chromium browser prototype focused on simpl
 
 **Current status:** early development. It has named workspaces, tabs, local data separation, and best-effort ad/tracker filtering from bundled rules. There is no app analytics, account, or sync service. Search queries go directly to DuckDuckGo when entered; websites still receive normal connection information. This is not anonymous browsing and Roomtrail is not ready for sensitive use.
 
-There is no stable release or signed installer yet. The Windows CI build is an unsigned development preview, not a supported release.
+The latest Windows CI package passed a local-fixture check for tracker blocking, per-site pause/resume, and workspace isolation ([run](https://github.com/vijayaramarao/roomtrail-browser/actions/runs/46727464799)). This does not yet verify compatibility with real websites. There is no stable release or signed installer yet; Windows builds are unsigned development previews, not supported releases.
 
 ## Help build Roomtrail
 
