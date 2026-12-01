@@ -10,7 +10,7 @@ There is no stable release or signed installer yet. The Windows CI build is an u
 
 ## Help build Roomtrail
 
-Contributions are welcome—especially Windows install/upgrade testing, in-browser filter and site-exception verification, accessibility, documentation, and security review. Start with the [contribution guide](https://github.com/vijayaramarao/roomtrail-browser/blob/main/CONTRIBUTING.md) or the open [privacy-filtering issue](https://github.com/vijayaramarao/roomtrail-browser/issues/2). Please use dummy data and don’t post private browsing or client information.
+Contributions are welcome—especially Windows install/upgrade testing, in-browser filter and site-exception verification, accessibility, documentation, and security review. Start with the official [contributor call](https://github.com/vijayaramarao/roomtrail-browser/issues/1), the [contribution guide](https://github.com/vijayaramarao/roomtrail-browser/blob/main/CONTRIBUTING.md), or the open [privacy-filtering issue](https://github.com/vijayaramarao/roomtrail-browser/issues/2). Please use dummy data and don’t post private browsing or client information.
 
 - [Roomtrail source](https://github.com/vijayaramarao/roomtrail-browser)
 - [Security policy and private vulnerability reporting](https://github.com/vijayaramarao/roomtrail-browser/blob/main/SECURITY.md)
