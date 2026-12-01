@@ -1,19 +1,21 @@
 # Vijaya Ramarao Bandla
 
-### Building a new web browser
+### Building Roomtrail — a free, privacy-first browser
 
-Welcome to my GitHub profile. My current focus is developing a new browser and preparing it for launch.
+Roomtrail is an open-source Electron/Chromium browser prototype focused on simple workspaces, user control, and privacy-respecting maintenance. It is licensed under GPL-3.0-or-later.
 
-## Browser project
+**Current status:** early development. It has named workspaces, tabs, local data separation, and best-effort ad/tracker filtering from bundled rules. There is no app analytics, account, or sync service. Search queries go directly to DuckDuckGo when entered; websites still receive normal connection information. This is not anonymous browsing and Roomtrail is not ready for sensitive use.
 
-**Status: In development**
+There is no stable release or signed installer yet. The Windows CI build is an unsigned development preview, not a supported release.
 
-This profile will be the starting point for project announcements and links to the browser's repository, documentation, and releases as they become available.
+## Help build Roomtrail
 
-## Follow the journey
+Contributions are welcome—especially Windows install/upgrade testing, in-browser filter and site-exception verification, accessibility, documentation, and security review. Start with the [contribution guide](https://github.com/vijayaramarao/roomtrail-browser/blob/main/CONTRIBUTING.md) or the open [privacy-filtering issue](https://github.com/vijayaramarao/roomtrail-browser/issues/2). Please use dummy data and don’t post private browsing or client information.
 
-Follow [@vijayaramarao](https://github.com/vijayaramarao) for future project updates.
+- [Roomtrail source](https://github.com/vijayaramarao/roomtrail-browser)
+- [Security policy and private vulnerability reporting](https://github.com/vijayaramarao/roomtrail-browser/blob/main/SECURITY.md)
+- [Windows build workflow](https://github.com/vijayaramarao/roomtrail-browser/actions/workflows/windows-build.yml)
 
 ---
 
-Release details and download links will be added when they are ready.
+I’ll update this page as the project’s release and support status changes.
