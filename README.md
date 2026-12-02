@@ -10,7 +10,9 @@ The latest observed Windows CI run passed the packaged build, tab/workspace smok
 
 ## Help build Roomtrail
 
-Contributions and honest feedback are welcome. Tell us what is confusing, which sites or workflows fail, and how installation works on your Windows setup. We especially need real install/upgrade testing, site-compatibility reports, accessibility improvements, documentation, and security review. Start with the [contributor call](https://github.com/vijayaramarao/roomtrail-browser/issues/1), [open issues](https://github.com/vijayaramarao/roomtrail-browser/issues), or the [contribution guide](https://github.com/vijayaramarao/roomtrail-browser/blob/main/CONTRIBUTING.md). Please use dummy data; never post credentials, browsing history, or private client information. Report security vulnerabilities through the [security policy](https://github.com/vijayaramarao/roomtrail-browser/blob/main/SECURITY.md), not a public issue.
+Contributions and honest feedback are welcome. Tell us what is confusing, which sites or workflows fail, and how installation works on your Windows setup. We especially need real install/upgrade testing, site-compatibility reports, accessibility improvements, documentation, and security review. Start with the [contributor call](https://github.com/vijayaramarao/roomtrail-browser/issues/1), [open issues](https://github.com/vijayaramarao/roomtrail-browser/issues), or the [contribution guide](https://github.com/vijayaramarao/roomtrail-browser/blob/main/CONTRIBUTING.md). Please use dummy data; never post credentials, browsing history, or private client information.
+
+Join the [Roomtrail Discord](https://discord.gg/VBMCheh7n) to ask questions and discuss the project. If you find a security vulnerability, [report it privately on GitHub](https://github.com/vijayaramarao/roomtrail-browser/security/advisories/new), not in Discord or a public issue.
 
 - [Roomtrail source](https://github.com/vijayaramarao/roomtrail-browser)
 - [Copyright, third-party attributions, and repository legal review](https://github.com/vijayaramarao/roomtrail-browser/blob/main/LEGAL_REVIEW.md)
