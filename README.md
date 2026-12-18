@@ -19,6 +19,15 @@ Join the [Roomtrail Discord](https://discord.gg/VBMCheh7n) to ask questions and 
 - [Security policy and private vulnerability reporting](https://github.com/vijayaramarao/roomtrail-browser/blob/main/SECURITY.md)
 - [Windows build workflow](https://github.com/vijayaramarao/roomtrail-browser/actions/workflows/windows-build.yml)
 
----
+**Current status:** unsigned Windows testing preview in early development—not a public beta or stable release, and not ready for sensitive use. The merged feature set includes named workspaces, tabs, local data separation, best-effort bundled ad/tracker filtering, and optional per-workspace tab restoration (off by default). There is no app analytics, account, or sync service. Search queries go directly to DuckDuckGo when entered; websites still receive normal connection information. Roomtrail is not anonymous browsing.
+
+Release readiness remains **31 complete / 6 open** for public beta and **2 complete / 3 open** for broad release.
+
+Recent Windows CI passed the packaged build, tab/workspace smoke checks, installer install/upgrade/uninstall checks, and representative network success/failure checks. This is not broad real-site compatibility or actual existing-profile migration testing. Windows artifacts are unsupported testing previews. Repository attribution and legal notes are maintainer materials, not legal clearance.
+
+## Community contributions
+
+Community contributor [Syamkumar Vasa (`@syamkumar-2111`)](https://github.com/syamkumar-2111) added accessible tab-loading feedback in merged [PR #86](https://github.com/vijayaramarao/roomtrail-browser/pull/86) and fixed workspace creation with inline naming in merged [PR #88](https://github.com/vijayaramarao/roomtrail-browser/pull/88). Both PR heads passed Windows CI.
+
 
 I’ll update this page as the project’s release and support status changes.
