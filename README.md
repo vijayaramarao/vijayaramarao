@@ -1,33 +1,203 @@
-# Vijaya Ramarao Bandla
+<div align="center">
 
-### Building Roomtrail — a free, privacy-first browser
+# Hi, I'm Vijaya Ramarao Bandla 👋
 
-Roomtrail is an open-source Electron/Chromium browser prototype focused on simple workspaces, user control, and privacy-respecting maintenance. It is licensed under GPL-3.0-or-later.
+### Independent Developer · IT Professional · Open Source Enthusiast
 
-**Current status:** early development; not ready for sensitive use. The merged feature set includes named workspaces, tabs, local data separation, best-effort bundled ad/tracker filtering, and optional per-workspace tab restoration (off by default). There is no app analytics, account, or sync service. Search queries go directly to DuckDuckGo when entered; websites still receive normal connection information. Roomtrail is not anonymous browsing.
+🇦🇺 Brisbane, Australia
 
-The latest observed Windows CI run passed the packaged build, tab/workspace smoke checks, installer install/upgrade/uninstall checks, and representative network success/failure checks ([run 46937211644](https://github.com/vijayaramarao/roomtrail-browser/actions/runs/46937211644)). This is not broad real-site compatibility or actual existing-profile migration testing. There is no stable release or signed installer; Windows artifacts are unsigned development previews, not supported releases. Repository attribution and legal notes are maintainer materials, not legal clearance.
+Building practical technology with a focus on privacy, automation,
+security and user control.
 
-## Help build Roomtrail
+[![GitHub](https://img.shields.io/badge/GitHub-vijayaramarao-181717?style=for-the-badge&logo=github)](https://github.com/vijayaramarao)
+[![Roomtrail](https://img.shields.io/badge/Roomtrail-Official_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://roomtrail.org)
 
-Contributions and honest feedback are welcome. Tell us what is confusing, which sites or workflows fail, and how installation works on your Windows setup. We especially need real install/upgrade testing, site-compatibility reports, accessibility improvements, documentation, and security review. Start with the [contributor call](https://github.com/vijayaramarao/roomtrail-browser/issues/1), [open issues](https://github.com/vijayaramarao/roomtrail-browser/issues), or the [contribution guide](https://github.com/vijayaramarao/roomtrail-browser/blob/main/CONTRIBUTING.md). Please use dummy data; never post credentials, browsing history, or private client information.
+</div>
 
-Join the [Roomtrail Discord](https://discord.gg/VBMCheh7n) to ask questions and discuss the project. If you find a security vulnerability, [report it privately on GitHub](https://github.com/vijayaramarao/roomtrail-browser/security/advisories/new), not in Discord or a public issue.
+---
 
-- [Roomtrail source](https://github.com/vijayaramarao/roomtrail-browser)
-- [Copyright, third-party attributions, and repository legal review](https://github.com/vijayaramarao/roomtrail-browser/blob/main/LEGAL_REVIEW.md)
-- [Security policy and private vulnerability reporting](https://github.com/vijayaramarao/roomtrail-browser/blob/main/SECURITY.md)
-- [Windows build workflow](https://github.com/vijayaramarao/roomtrail-browser/actions/workflows/windows-build.yml)
+## 👨‍💻 About Me
 
-**Current status:** unsigned Windows testing preview in early development—not a public beta or stable release, and not ready for sensitive use. The merged feature set includes named workspaces, tabs, local data separation, best-effort bundled ad/tracker filtering, and optional per-workspace tab restoration (off by default). There is no app analytics, account, or sync service. Search queries go directly to DuckDuckGo when entered; websites still receive normal connection information. Roomtrail is not anonymous browsing.
+I'm an independent developer and IT professional based in Brisbane,
+Australia, with a passion for building useful software, exploring
+emerging technologies and solving real-world problems.
 
-Release readiness remains **31 complete / 6 open** for public beta and **2 complete / 3 open** for broad release.
+My interests span software development, infrastructure, cybersecurity,
+artificial intelligence, automation and self-hosted systems.
 
-Recent Windows CI passed the packaged build, tab/workspace smoke checks, installer install/upgrade/uninstall checks, and representative network success/failure checks. This is not broad real-site compatibility or actual existing-profile migration testing. Windows artifacts are unsupported testing previews. Repository attribution and legal notes are maintainer materials, not legal clearance.
+I believe technology should give people more control over their
+digital lives, not less.
 
-## Community contributions
+- 🔭 Currently developing **Roomtrail Browser**
+- 🛡️ Exploring privacy-focused software and secure application design
+- 🤖 Building AI-assisted workflows and intelligent automation
+- 🖥️ Experimenting with self-hosted infrastructure and home labs
+- 📡 Exploring embedded systems, IoT and software-defined radio
+- 🌱 Continuously learning, experimenting and improving
+- 🤝 Open to meaningful collaborations and open-source contributions
 
-Community contributor [Syamkumar Vasa (`@syamkumar-2111`)](https://github.com/syamkumar-2111) added accessible tab-loading feedback in merged [PR #86](https://github.com/vijayaramarao/roomtrail-browser/pull/86) and fixed workspace creation with inline naming in merged [PR #88](https://github.com/vijayaramarao/roomtrail-browser/pull/88). Both PR heads passed Windows CI.
+---
 
+## 🚀 Featured Project
 
-I’ll update this page as the project’s release and support status changes.
+<div align="center">
+
+# 🌐 Roomtrail Browser
+
+**Separate your spaces. Control your browsing.**
+
+An independent, open-source browser built around workspace separation,
+privacy-conscious defaults and user control.
+
+[![Website](https://img.shields.io/badge/Website-Roomtrail.org-2563EB?style=for-the-badge)](https://roomtrail.org)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/vijayaramarao/roomtrail-browser)
+[![License](https://img.shields.io/badge/License-GPL--3.0--or--later-green?style=for-the-badge)](https://github.com/vijayaramarao/roomtrail-browser)
+[![Status](https://img.shields.io/badge/Status-Active_Development-orange?style=for-the-badge)](https://github.com/vijayaramarao/roomtrail-browser)
+
+</div>
+
+### Why Roomtrail?
+
+Work, personal browsing, research and everyday activities often end up
+mixed together in a single browser environment.
+
+Roomtrail is my attempt to make browsing more organised, transparent
+and manageable, without requiring another account or cloud service.
+
+### ✨ Current Features
+
+- 🗂️ Named workspaces with separate local browsing storage
+- 📑 Tab management within individual workspaces
+- 🛡️ Built-in, best-effort ad and tracker filtering
+- ⚙️ Per-site filtering controls
+- 🔐 Website permissions denied by default
+- 💾 Optional workspace tab restoration, disabled by default
+- 🧹 Workspace-specific browsing data cleanup
+- 📦 Automated Windows packaging and testing
+- 🔍 Open-source development and transparent release criteria
+
+### Privacy by Design
+
+- No built-in application analytics
+- No mandatory user accounts
+- No cloud synchronisation service
+- Local workspace data management
+- Bundled filtering rules
+
+Roomtrail is not an anonymity tool. Websites and search providers
+still receive normal network information.
+
+### 🛣️ Development Roadmap
+
+| Area | Status |
+|------|--------|
+| Core browser functionality | ✅ Implemented |
+| Workspace storage separation | ✅ Implemented |
+| Ad and tracker filtering | ✅ Implemented |
+| Optional session restoration | ✅ Implemented |
+| Windows packaging automation | ✅ Implemented |
+| Accessibility and compatibility testing | 🟡 In progress |
+| Security and privacy validation | 🟡 In progress |
+| Verified publisher signing | ⚪ Planned |
+| Public beta | ⚪ Planned |
+| Stable release | ⚪ Future |
+
+> **Development status:** Roomtrail is currently an experimental
+> browser under active development. It is not yet recommended for
+> sensitive browsing or production use.
+
+### Get Involved
+
+Contributions, constructive feedback and testing assistance are welcome.
+
+- [Explore the source code](https://github.com/vijayaramarao/roomtrail-browser)
+- [Report a bug or suggest a feature](https://github.com/vijayaramarao/roomtrail-browser/issues)
+- [Follow development](https://github.com/vijayaramarao/roomtrail-browser/pulls)
+- [View automated builds](https://github.com/vijayaramarao/roomtrail-browser/actions)
+- [Visit Roomtrail.org](https://roomtrail.org)
+
+If you find the project interesting, consider giving it a ⭐.
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Software Development
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+
+### Infrastructure & DevOps
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
+
+### Hardware & Experimentation
+
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-009688?style=flat-square)
+![SDR](https://img.shields.io/badge/Software_Defined_Radio-6A1B9A?style=flat-square)
+
+---
+
+## 🧪 What I'm Exploring
+
+Beyond Roomtrail, I enjoy experimenting with:
+
+- **Artificial Intelligence:** AI agents and practical automation
+- **Cybersecurity:** Defensive security and system hardening
+- **Self-Hosting:** Local-first services and personal infrastructure
+- **IoT:** Connected devices, sensors and embedded systems
+- **Networking:** Network monitoring and infrastructure management
+- **Radio Technology:** Software-defined radio and signal visualisation
+- **Productivity:** Tools that reduce repetitive manual work
+
+---
+
+## 💡 My Development Philosophy
+
+- Privacy should be a design principle, not a marketing feature.
+- Users should remain in control of their data.
+- Automation should simplify work without sacrificing accountability.
+- Security requires continuous testing and improvement.
+- Open-source software should be understandable and maintainable.
+- Real-world evidence matters more than feature checklists.
+
+---
+
+## 🤝 Let's Collaborate
+
+I'm interested in connecting with developers, security researchers,
+designers and technology enthusiasts who share a passion for building
+useful and responsible software.
+
+Whether it's reporting an issue, reviewing code, improving
+documentation or contributing a new idea, every contribution matters.
+
+---
+
+<div align="center">
+
+### Building independently. Learning continuously. Sharing openly.
+
+**Vijaya Ramarao Bandla**
+
+[GitHub](https://github.com/vijayaramarao) ·
+[Roomtrail.org](https://roomtrail.org) ·
+[Roomtrail Browser](https://github.com/vijayaramarao/roomtrail-browser)
+
+🇦🇺 Brisbane, Australia
+
+</div>
