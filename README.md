@@ -35,6 +35,17 @@ I started with a single message. I typed `/ping` into Sideband on Android, and m
 
 The phone and server communicate over local Wi-Fi. The basic setup needs neither a dedicated radio nor an AI model. I run optional local inference with Llama 3.2 3B in a container with networking disabled.
 
+### Beyond Wi-Fi: mesh, LoRa and packet radio
+
+A two-word check-in and a Git repository have very different bandwidth needs. That’s why I’m exploring several ways to move information when a conventional connection isn’t available.
+
+- **Reticulum over Wi-Fi and Ethernet · Tested.** My Android phone and wired Linux server exchanged signed messages and files over the home LAN.
+- **Meshtastic and LoRa · Monitoring.** I connected an M5Stack Unit-C6L over USB. I can check its radio status from Sideband and simulate a three-node mesh, but Last Human doesn’t forward messages onto Meshtastic.
+- **APRS · Research.** The Automatic Packet Reporting System carries short messages, positions and telemetry over amateur radio. I’m interested in uses like local weather reports. APRS traffic can be public, and v0.2.0 has no APRS gateway.
+- **RNode and HF radio · Future tests.** I want to test native Reticulum links over LoRa and explore longer-distance HF paths. I haven’t measured over-the-air range yet.
+
+**[Visit lasthuman.co](https://lasthuman.co)** · [Try ten commands](https://lasthuman.co/#demo) · [Compare network options](https://lasthuman.co/#links) · [Set up your first node](https://lasthuman.co/#setup)
+
 ### Three moments from the first field test
 
 - **A six-second answer.** I asked why the sky is blue. The model on my home server explained Rayleigh scattering in about six seconds in that trial.
