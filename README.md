@@ -6,55 +6,74 @@
 
 🇦🇺 Brisbane, Australia
 
-Building practical technology with a focus on privacy, automation,
-security and user control.
+I build software for two kinds of independence: keeping browsing contexts separate
+and keeping local services useful when the internet goes down.
 
-[![GitHub](https://img.shields.io/badge/GitHub-vijayaramarao-181717?style=for-the-badge&logo=github)](https://github.com/vijayaramarao)
-[![Roomtrail](https://img.shields.io/badge/Roomtrail-Official_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://roomtrail.org)
+[**Last Human**](https://lasthuman.co) · [**Roomtrail Browser**](https://roomtrail.org)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 📡 Last Human
 
-I'm an independent developer and IT professional based in Brisbane,
-Australia, with a passion for building useful software, exploring
-emerging technologies and solving real-world problems.
+**When the internet goes dark, stay connected.**
 
-My interests span software development, infrastructure, cybersecurity,
-artificial intelligence, automation and self-hosted systems.
+[![Release](https://img.shields.io/badge/Release-v0.2.0-ED7136?style=for-the-badge)](https://github.com/vijayaramarao/lasthuman/releases/tag/v0.2.0)
+[![Demo](https://img.shields.io/badge/Interactive_Demo-Last_Human-182624?style=for-the-badge)](https://lasthuman.co/#demo)
+[![Code](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/vijayaramarao/lasthuman)
 
-I believe technology should give people more control over their
-digital lives, not less.
+**31 December 2026 · Brisbane** — I released Last Human v0.2.0 with ten experimental modules.
 
-- 🔭 Currently developing **Roomtrail Browser**
-- 🛡️ Exploring privacy-focused software and secure application design
-- 🤖 Building AI-assisted workflows and intelligent automation
-- 🖥️ Experimenting with self-hosted infrastructure and home labs
-- 📡 Exploring embedded systems, IoT and software-defined radio
-- 🌱 Continuously learning, experimenting and improving
-- 🤝 Open to meaningful collaborations and open-source contributions
+The question behind it was simple: **if my internet connection disappeared, what could my phone still do with the computer sitting in my house?**
+
+I started with a single message. I typed `/ping` into Sideband on Android, and my Linux server replied: **Last Human online.** That same conversation now lets me fetch a file, search field notes, ask a local AI a question or retrieve a Git update.
+
+### How it works
+
+**Android · Sideband → signed LXMF messages over Reticulum → Linux home server**
+
+The phone and server communicate over local Wi-Fi. The basic setup needs neither a dedicated radio nor an AI model. I run optional local inference with Llama 3.2 3B in a container with networking disabled.
+
+### Three moments from the first field test
+
+- **A six-second answer.** I asked why the sky is blue. The model on my home server explained Rayleigh scattering in about six seconds in that trial.
+- **A photo that exposed a bug.** My first picture got a help message instead of a receipt. Sideband handles inline images differently from ordinary files. After fixing that, I saved a 2,674-byte WebP on the server and retrieved it on Android.
+- **Git without a remote server.** My phone received a demo repository and an incremental update. A separate automated test cloned the first bundle, applied the second and verified that both copies reached the same commit.
+
+<details>
+<summary><strong>Explore all ten modules and example commands</strong></summary>
+
+| Module | What it does | Try it |
+| --- | --- | --- |
+| Core | Checks the signed messaging link | `/ping` |
+| Watch | Reports interfaces and known paths | `/network` |
+| Intelligence | Answers questions using a local model | `/ask Why is the sky blue?` |
+| Drop | Stores and retrieves small files per sender | `/files` |
+| Library | Searches local field notes | `/find power` |
+| Bridge | Reads Meshtastic radio telemetry over USB | `/radio` |
+| Lab | Simulates outages, retries and expiry | `/lab recover 30` |
+| Rescue | Lists voluntary check-ins that expire after an hour | `/rescue list` |
+| Home | Reads Linux host power and battery status | `/home power` |
+| Git | Lists Git bundles staged for offline retrieval | `/git list` |
+
+</details>
+
+**What’s tested:** Android and Linux on a home LAN, plus a separate installation and messaging test with networking disabled. The home router still had internet during the phone tests. The M5Stack Unit-C6L integration reads telemetry only. Two-radio delivery remains untested, and check-ins do not dispatch emergency alerts.
+
+[Installation guide](https://github.com/vijayaramarao/lasthuman/blob/v0.2.0/INSTALL.md) · [Release notes](https://github.com/vijayaramarao/lasthuman/releases/tag/v0.2.0) · [Licensing](https://github.com/vijayaramarao/lasthuman/blob/v0.2.0/LICENSING.md) · [Report a field test](https://github.com/vijayaramarao/lasthuman/issues)
+
+**Related viewing:** [Bypass Your ISP — Data Slayer](https://youtu.be/9lP7bp9KE4s)
 
 ---
 
-## 🚀 Featured Project
-
-<div align="center">
-
-# 🌐 Roomtrail Browser
+## 🌐 Roomtrail Browser
 
 **Separate your spaces. Control your browsing.**
 
-An independent, open-source browser built around workspace separation,
-privacy-conscious defaults and user control.
-
 [![Website](https://img.shields.io/badge/Website-Roomtrail.org-2563EB?style=for-the-badge)](https://roomtrail.org)
-[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/vijayaramarao/roomtrail-browser)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/vijayaramarao/roomtrail-browser)
 [![License](https://img.shields.io/badge/License-GPL--3.0--or--later-green?style=for-the-badge)](https://github.com/vijayaramarao/roomtrail-browser)
-[![Status](https://img.shields.io/badge/Status-Active_Development-orange?style=for-the-badge)](https://github.com/vijayaramarao/roomtrail-browser)
-
-</div>
 
 ### Why Roomtrail?
 
@@ -154,7 +173,7 @@ If you find the project interesting, consider giving it a ⭐.
 
 ## 🧪 What I'm Exploring
 
-Beyond Roomtrail, I enjoy experimenting with:
+Beyond these projects, I enjoy experimenting with:
 
 - **Artificial Intelligence:** AI agents and practical automation
 - **Cybersecurity:** Defensive security and system hardening
@@ -195,6 +214,7 @@ documentation or contributing a new idea, every contribution matters.
 **Vijaya Ramarao Bandla**
 
 [GitHub](https://github.com/vijayaramarao) ·
+[Last Human](https://lasthuman.co) ·
 [Roomtrail.org](https://roomtrail.org) ·
 [Roomtrail Browser](https://github.com/vijayaramarao/roomtrail-browser)
 
