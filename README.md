@@ -1,25 +1,44 @@
-<div align="center">
+# I'm Vijaya Ramarao Bandla
 
-# Hi, I'm Vijaya Ramarao Bandla 👋
+Independent developer and IT professional · Brisbane, Australia
 
-### Independent Developer · IT Professional · Open Source Enthusiast
+## When mobile networks and the internet go down, how will you tell someone you're safe?
 
-🇦🇺 Brisbane, Australia
+I build and test **alternative communications with [Reticulum](https://reticulum.network/)**. My goal is for families, neighbours and teams to practise a simple check-in while everything works, so they know what to do when it doesn't.
 
-I build software for two kinds of independence: keeping browsing contexts separate
-and keeping local services useful when the internet goes down.
+Two messaging apps can look like two backups. If both need the same mobile tower, losing that tower takes out both. The question I ask about every backup is **what does it still depend on?**
 
-[**Last Human**](https://lasthuman.co) · [**Roomtrail Browser**](https://roomtrail.org)
+[Learn Reticulum in seven days](https://lasthuman.co/#learn) · [Explore Last Human](https://lasthuman.co) · [Read the Reticulum manual](https://reticulum.network/manual/)
 
-</div>
+### Start with two phones, not a radio purchase
 
----
+Reticulum is networking software that can carry messages over local Wi-Fi, Ethernet or compatible radios. [Sideband](https://github.com/markqvist/Sideband) is the app I use to send encrypted messages via LXMF, a messaging protocol built on Reticulum. Two people can talk directly without a cloud account or my server.
 
-## 📡 [Last Human](https://lasthuman.co) · Radio Edition
+**Try this drill with someone you trust, before an emergency:**
 
-**If a provider closes an account, should two people in the same room lose the ability to communicate?**
+1. **Set up together.** Install Sideband on two supported devices. Enable local discovery, join the same Wi-Fi network and exchange LXMF addresses in person. Avoid guest networks that isolate devices.
+2. **Remove the usual routes.** Use a spare router with no internet uplink. Turn off mobile data on both phones, keep Wi-Fi on and confirm both devices stay connected to that router.
+3. **Practise a useful message.** Send: `DRILL · 18:00 · Both safe at home · Need nothing · Next check-in 19:00`. Ask the other person to reply with the next check-in time. A delivery tick alone can't tell you they understood.
+4. **Swap roles.** Let the other person run the drill without your help. Write down what failed, fix one thing and repeat next month.
 
-I believe communication is a right. I also think the best way to protect that right is to share the practical skills behind it. That’s why I built Last Human in Brisbane, starting with an Android phone and a Linux home server.
+### Plan for the next thing to fail
+
+| If you lose… | What to prepare now |
+|---|---|
+| Internet or a cloud login | Keep contacts and essential instructions offline. At work, ask a shift lead to retrieve the outage plan without company sign-in. |
+| Mains power | Charge power banks and test how long the phones **and access point** run on backup power. Include any server or relay you rely on. |
+| Local Wi-Fi coverage | Test a separate path between the places people actually use. Compatible LoRa radios running RNode can carry short Reticulum messages. Distance, terrain and powered relays matter. |
+| Every digital path | Put check-in times, a missed-contact plan and a safe meeting point on paper. Follow local warnings; never travel through danger to make a check-in. |
+
+A mesh can relay messages only where a working route exists. **No reply means status unknown.** Agree beforehand who will try the fallback and when.
+
+> In Australia, call **Triple Zero (000)** for immediate danger to life or property. Follow official emergency warnings. Reticulum and Last Human do not dispatch help or guarantee delivery.
+
+## 📡 Last Human · my Reticulum field project
+
+I built [Last Human](https://lasthuman.co) to explore what a community could keep running locally during a prolonged outage. A phone-to-phone message answers “Are you safe?” A shared server can also answer “Who has checked in?” and “Where did we put the power outage guide?”
+
+On an authorised Sideband connection, try `/rescue safe` to post a one-hour check-in, `/rescue list` to read the shared board and `/find power` to search local notes. The board needs a reachable server. Even `/rescue need` only posts a status; nobody is automatically alerted.
 
 [**Get v0.3.0**](https://github.com/vijayaramarao/lasthuman/releases/tag/v0.3.0) · [Source](https://github.com/vijayaramarao/lasthuman) · [Interactive demo](https://lasthuman.co/#demo) · [Seven-day Reticulum guide](https://lasthuman.co/#learn)
 
