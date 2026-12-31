@@ -34,7 +34,13 @@ A mesh can relay messages only where a working route exists. **No reply means st
 
 > In Australia, call **Triple Zero (000)** for immediate danger to life or property. Follow official emergency warnings. Reticulum and Last Human do not dispatch help or guarantee delivery.
 
-## 📡 Last Human · my Reticulum field project
+## 📡 Last Human OS · my Reticulum field project
+
+I’ve put the station on a [bootable USB](https://github.com/vijayaramarao/lasthuman/releases/tag/v0.4.0-preview.1) so someone else can try it without rebuilding my home lab. My benchmark is simple: can a second person retrieve a useful note after we unplug the internet uplink?
+
+[Try the first-boot drill](https://lasthuman.co/#os) · [Share a hardware result](https://github.com/vijayaramarao/lasthuman/issues/new?template=field-test.md) · [Help translate, test or teach](https://github.com/vijayaramarao/lasthuman/blob/main/CONTRIBUTING.md)
+
+The preview booted in an offline virtual machine. I’m looking for independent hardware tests, especially on older PCs. No radio required.
 
 I built [Last Human](https://lasthuman.co) to explore what a community could keep running locally during a prolonged outage. A phone-to-phone message answers “Are you safe?” A shared server can also answer “Who has checked in?” and “Where did we put the power outage guide?”
 
