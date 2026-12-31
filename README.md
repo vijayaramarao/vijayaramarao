@@ -63,7 +63,7 @@ The phone and server communicate over local Wi-Fi. The basic setup needs neither
 
 [Installation guide](https://github.com/vijayaramarao/lasthuman/blob/v0.2.0/INSTALL.md) · [Release notes](https://github.com/vijayaramarao/lasthuman/releases/tag/v0.2.0) · [Licensing](https://github.com/vijayaramarao/lasthuman/blob/v0.2.0/LICENSING.md) · [Report a field test](https://github.com/vijayaramarao/lasthuman/issues)
 
-**Related viewing:** [Bypass Your ISP — Data Slayer](https://youtu.be/9lP7bp9KE4s)
+
 
 ---
 
